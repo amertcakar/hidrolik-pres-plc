@@ -1,6 +1,6 @@
 # Hidrolik Pres
 
-CODESYS'te ladder ile yazdığım çift el kumandalı pres programı. Stajda hidrolik üretimini gördükten sonra PLC öğrenirken yaptım. Yapay zekâdan da yardım aldım.
+CODESYS'te ladder ile yazdığım çift el kumandalı pres programı. Yapay zekâdan yardım aldım.
 
 ![Ladder](docs/ladder.png)
 
